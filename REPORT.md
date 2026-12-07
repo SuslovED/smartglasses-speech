@@ -67,7 +67,7 @@ y_{\mathrm{DAS}}[n]=\frac{1}{7}\sum_{m=0}^{6}x_m[n+\hat\tau_m].
 Для каждого выбранного окна применялось окно Ханна $`w[j]`$. Пусть $`V_i[k]`$ — коэффициент БПФ нормированного окна $`i`$. Мощность в полосе $`b`$ и требуемая поправка определялись так:
 
 ```math
-V_i[k]=\operatorname{FFT}\{w[j]v_i[j]\}[k],\qquad
+V_i[k]=\mathrm{FFT}\bigl(w[j]v_i[j]\bigr)[k],\qquad
 P_b(v)=\frac{1}{M}\sum_{i=1}^{M}\sum_{k:\,f_k\in b}|V_i[k]|^2,
 ```
 
