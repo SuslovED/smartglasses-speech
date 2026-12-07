@@ -1,0 +1,13 @@
+{
+  "owner_file": "data/raw/LibriSpeech/dev-clean/1272/128104/1272-128104-0000.flac",
+  "other_file": "data/raw/LibriSpeech/dev-clean/1462/170138/1462-170138-0007.flac",
+  "rir_file": "data/raw/CHiME_Aria_real_RIR/GICWmAAnG30z7tkWAGvSvfTwTk0PbsYvAABk.pkl",
+  "mouth_id": "mic_mouth_source0",
+  "far_id": "mic_to_ft_sound_source0",
+  "sample_rate_hz": 16000,
+  "clip_samples": 80000,
+  "reference_channel": 0,
+  "other_gain": 1.2061330868126665,
+  "snr_db": 0.0,
+  "si_sdr_owner_ref_mic_db": -0.002043634948445394
+}

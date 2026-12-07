@@ -1,0 +1,256 @@
+{
+  "scene": {
+    "owner_file": "data/raw/LibriSpeech/dev-clean/1272/128104/1272-128104-0000.flac",
+    "other_file": "data/raw/LibriSpeech/dev-clean/1462/170138/1462-170138-0007.flac",
+    "rir_file": "data/raw/CHiME_Aria_real_RIR/GICWmAAnG30z7tkWAGvSvfTwTk0PbsYvAABk.pkl",
+    "mouth_id": "mic_mouth_source0",
+    "far_id": "mic_to_ft_sound_source0",
+    "sample_rate_hz": 16000,
+    "clip_samples": 80000,
+    "reference_channel": 0,
+    "other_gain": 1.2061330868126665,
+    "snr_db": 0.0,
+    "si_sdr_owner_ref_mic_db": -0.002043634948445394
+  },
+  "input_snr_db": 0.0,
+  "relative_delays_samples": [
+    0.0,
+    1.5038695335388184,
+    -0.14570730924606323,
+    2.352757215499878,
+    1.9321982860565186,
+    4.3202314376831055,
+    4.990044593811035
+  ],
+  "clean_alignment_samples": 160,
+  "positions": [
+    {
+      "source_id": "mic_to_ft_sound_source0",
+      "distance_m": 2.113457202911377,
+      "azimuth_deg": -10.0,
+      "elevation_deg": 2.9834446155509124,
+      "output_snr_db": -3.1531090945118043,
+      "si_sdr": {
+        "owner_ref_mic": {
+          "baseline_db": -0.002043634948445394,
+          "delay_and_sum_db": -3.3141345882503526,
+          "improvement_db": -3.312090953301907
+        },
+        "owner_clean": {
+          "baseline_db": -11.686004996620898,
+          "delay_and_sum_db": -13.913542716039778,
+          "improvement_db": -2.22753771941888
+        }
+      }
+    },
+    {
+      "source_id": "mic_to_ft_sound_source1",
+      "distance_m": 2.113457202911377,
+      "azimuth_deg": -20.0,
+      "elevation_deg": 2.9834446155509124,
+      "output_snr_db": -2.951064361286134,
+      "si_sdr": {
+        "owner_ref_mic": {
+          "baseline_db": -0.020259399315567528,
+          "delay_and_sum_db": -3.1117837732043685,
+          "improvement_db": -3.091524373888801
+        },
+        "owner_clean": {
+          "baseline_db": -11.713865058323613,
+          "delay_and_sum_db": -13.809644842803277,
+          "improvement_db": -2.0957797844796637
+        }
+      }
+    },
+    {
+      "source_id": "mic_to_ft_sound_source2",
+      "distance_m": 2.113457202911377,
+      "azimuth_deg": -29.999999999999996,
+      "elevation_deg": 2.9834446155509124,
+      "output_snr_db": -2.70510993816666,
+      "si_sdr": {
+        "owner_ref_mic": {
+          "baseline_db": -0.04830225506201158,
+          "delay_and_sum_db": -2.884421647832689,
+          "improvement_db": -2.8361193927706774
+        },
+        "owner_clean": {
+          "baseline_db": -11.766731437659622,
+          "delay_and_sum_db": -13.70368234546818,
+          "improvement_db": -1.9369509078085585
+        }
+      }
+    },
+    {
+      "source_id": "mic_to_ft_sound_source3",
+      "distance_m": 2.113457202911377,
+      "azimuth_deg": -40.0,
+      "elevation_deg": 2.9834446155509124,
+      "output_snr_db": -2.4637204340194288,
+      "si_sdr": {
+        "owner_ref_mic": {
+          "baseline_db": -0.06744171409529764,
+          "delay_and_sum_db": -2.654164268799444,
+          "improvement_db": -2.586722554704146
+        },
+        "owner_clean": {
+          "baseline_db": -11.813312574539928,
+          "delay_and_sum_db": -13.599992380256626,
+          "improvement_db": -1.7866798057166982
+        }
+      }
+    },
+    {
+      "source_id": "mic_to_ft_sound_source4",
+      "distance_m": 2.113457202911377,
+      "azimuth_deg": -50.0,
+      "elevation_deg": 2.9834446155509124,
+      "output_snr_db": -2.2286590197501486,
+      "si_sdr": {
+        "owner_ref_mic": {
+          "baseline_db": -0.0745633883764718,
+          "delay_and_sum_db": -2.408511094273993,
+          "improvement_db": -2.333947705897521
+        },
+        "owner_clean": {
+          "baseline_db": -11.792815150488545,
+          "delay_and_sum_db": -13.411756790040686,
+          "improvement_db": -1.6189416395521405
+        }
+      }
+    },
+    {
+      "source_id": "mic_to_ft_sound_source5",
+      "distance_m": 2.113457202911377,
+      "azimuth_deg": -59.99999999999999,
+      "elevation_deg": 2.9834446155509124,
+      "output_snr_db": -1.9131115650852704,
+      "si_sdr": {
+        "owner_ref_mic": {
+          "baseline_db": -0.06720045170577338,
+          "delay_and_sum_db": -2.0715732341046222,
+          "improvement_db": -2.004372782398849
+        },
+        "owner_clean": {
+          "baseline_db": -11.698803627794307,
+          "delay_and_sum_db": -13.052057962764268,
+          "improvement_db": -1.3532543349699608
+        }
+      }
+    },
+    {
+      "source_id": "mic_to_ft_sound_source6",
+      "distance_m": 2.113457202911377,
+      "azimuth_deg": 0.0,
+      "elevation_deg": 2.9834446155509124,
+      "output_snr_db": -3.376351014100696,
+      "si_sdr": {
+        "owner_ref_mic": {
+          "baseline_db": 0.024167836402946286,
+          "delay_and_sum_db": -3.515236928740477,
+          "improvement_db": -3.5394047651434235
+        },
+        "owner_clean": {
+          "baseline_db": -11.63200465751789,
+          "delay_and_sum_db": -13.99730978879273,
+          "improvement_db": -2.365305131274841
+        }
+      }
+    },
+    {
+      "source_id": "mic_to_ft_sound_source7",
+      "distance_m": 2.113457202911377,
+      "azimuth_deg": 10.0,
+      "elevation_deg": 2.9834446155509124,
+      "output_snr_db": -3.712509709474066,
+      "si_sdr": {
+        "owner_ref_mic": {
+          "baseline_db": 0.03613441799000361,
+          "delay_and_sum_db": -3.855223626080615,
+          "improvement_db": -3.8913580440706186
+        },
+        "owner_clean": {
+          "baseline_db": -11.667712793690054,
+          "delay_and_sum_db": -14.281026417474159,
+          "improvement_db": -2.613313623784105
+        }
+      }
+    },
+    {
+      "source_id": "mic_to_ft_sound_source8",
+      "distance_m": 2.113457202911377,
+      "azimuth_deg": 29.999999999999996,
+      "elevation_deg": 2.9834446155509124,
+      "output_snr_db": -4.304299643101073,
+      "si_sdr": {
+        "owner_ref_mic": {
+          "baseline_db": 0.04857238202423453,
+          "delay_and_sum_db": -4.4182840760374,
+          "improvement_db": -4.466856458061635
+        },
+        "owner_clean": {
+          "baseline_db": -11.657765421152714,
+          "delay_and_sum_db": -14.680155429986252,
+          "improvement_db": -3.022390008833538
+        }
+      }
+    },
+    {
+      "source_id": "mic_to_ft_sound_source9",
+      "distance_m": 2.113457202911377,
+      "azimuth_deg": 40.0,
+      "elevation_deg": 2.9834446155509124,
+      "output_snr_db": -4.72250894846896,
+      "si_sdr": {
+        "owner_ref_mic": {
+          "baseline_db": 0.09051919478184844,
+          "delay_and_sum_db": -4.77236540651778,
+          "improvement_db": -4.862884601299628
+        },
+        "owner_clean": {
+          "baseline_db": -11.566940362177714,
+          "delay_and_sum_db": -14.875955164416101,
+          "improvement_db": -3.309014802238387
+        }
+      }
+    },
+    {
+      "source_id": "mic_to_ft_sound_source10",
+      "distance_m": 2.113457202911377,
+      "azimuth_deg": 50.0,
+      "elevation_deg": 2.9834446155509124,
+      "output_snr_db": -5.015716112446613,
+      "si_sdr": {
+        "owner_ref_mic": {
+          "baseline_db": 0.11773352010446159,
+          "delay_and_sum_db": -5.010465978849501,
+          "improvement_db": -5.128199498953963
+        },
+        "owner_clean": {
+          "baseline_db": -11.536124343498456,
+          "delay_and_sum_db": -15.009265000146002,
+          "improvement_db": -3.473140656647546
+        }
+      }
+    },
+    {
+      "source_id": "mic_to_ft_sound_source11",
+      "distance_m": 2.113457202911377,
+      "azimuth_deg": 59.99999999999999,
+      "elevation_deg": 2.9834446155509124,
+      "output_snr_db": -5.1393063602953335,
+      "si_sdr": {
+        "owner_ref_mic": {
+          "baseline_db": 0.09514881542378895,
+          "delay_and_sum_db": -5.154793087922524,
+          "improvement_db": -5.249941903346313
+        },
+        "owner_clean": {
+          "baseline_db": -11.60268667866395,
+          "delay_and_sum_db": -15.15914486618497,
+          "improvement_db": -3.55645818752102
+        }
+      }
+    }
+  ]
+}

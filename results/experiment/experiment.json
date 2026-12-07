@@ -1,0 +1,1315 @@
+{
+  "seed": 42,
+  "rir_file": "data/raw/CHiME_Aria_real_RIR/GICWmAAnG30z7tkWAGvSvfTwTk0PbsYvAABk.pkl",
+  "mouth_id": "mic_mouth_source0",
+  "far_id": "mic_to_ft_sound_source0",
+  "sample_rate_hz": 16000,
+  "clip_samples": 80000,
+  "reference_channel": 0,
+  "relative_delays_samples": [
+    0.0,
+    1.5038695335388184,
+    -0.14570730924606323,
+    2.352757215499878,
+    1.9321982860565186,
+    4.3202314376831055,
+    4.990044593811035
+  ],
+  "clean_alignment_samples": 160,
+  "pairs": [
+    {
+      "id": "pair_01",
+      "split": "calibration",
+      "owner_file": "data/raw/LibriSpeech/dev-clean/2086/149220/2086-149220-0029.flac",
+      "other_file": "data/raw/LibriSpeech/dev-clean/174/50561/174-50561-0005.flac",
+      "owner_clean": "calibration/pair_01/owner_clean.wav",
+      "owner_ref_mic": "calibration/pair_01/owner_ref_mic.wav",
+      "variants": [
+        {
+          "input_snr_db": -5,
+          "other_gain": 13.827043544778807,
+          "mixture": "calibration/pair_01/snr_-5db_mixture.wav",
+          "delay_and_sum": "calibration/pair_01/snr_-5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": -5.110602478155042,
+              "delay_and_sum_db": -8.86223405720447,
+              "improvement_db": -3.7516315790494277
+            },
+            "owner_clean": {
+              "baseline_db": -11.65677202511393,
+              "delay_and_sum_db": -14.179054695947325,
+              "improvement_db": -2.5222826708333947
+            }
+          }
+        },
+        {
+          "input_snr_db": 0,
+          "other_gain": 7.775517990435576,
+          "mixture": "calibration/pair_01/snr_+0db_mixture.wav",
+          "delay_and_sum": "calibration/pair_01/snr_+0db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": -0.061925640126834214,
+              "delay_and_sum_db": -3.767287815640179,
+              "improvement_db": -3.705362175513345
+            },
+            "owner_clean": {
+              "baseline_db": -8.237745218792378,
+              "delay_and_sum_db": -10.330374430793778,
+              "improvement_db": -2.0926292120014
+            }
+          }
+        },
+        {
+          "input_snr_db": 5,
+          "other_gain": 4.372495090782942,
+          "mixture": "calibration/pair_01/snr_+5db_mixture.wav",
+          "delay_and_sum": "calibration/pair_01/snr_+5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": 4.965327998160884,
+              "delay_and_sum_db": 1.2770296985559004,
+              "improvement_db": -3.6882982996049836
+            },
+            "owner_clean": {
+              "baseline_db": -6.138191044049872,
+              "delay_and_sum_db": -7.393254054908437,
+              "improvement_db": -1.2550630108585645
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pair_02",
+      "split": "calibration",
+      "owner_file": "data/raw/LibriSpeech/dev-clean/2277/149896/2277-149896-0020.flac",
+      "other_file": "data/raw/LibriSpeech/dev-clean/7976/105575/7976-105575-0025.flac",
+      "owner_clean": "calibration/pair_02/owner_clean.wav",
+      "owner_ref_mic": "calibration/pair_02/owner_ref_mic.wav",
+      "variants": [
+        {
+          "input_snr_db": -5,
+          "other_gain": 4.029621637329839,
+          "mixture": "calibration/pair_02/snr_-5db_mixture.wav",
+          "delay_and_sum": "calibration/pair_02/snr_-5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": -5.066987947350869,
+              "delay_and_sum_db": -8.143438750783513,
+              "improvement_db": -3.0764508034326443
+            },
+            "owner_clean": {
+              "baseline_db": -8.728607207758747,
+              "delay_and_sum_db": -11.578498562623011,
+              "improvement_db": -2.8498913548642637
+            }
+          }
+        },
+        {
+          "input_snr_db": 0,
+          "other_gain": 2.266022771551766,
+          "mixture": "calibration/pair_02/snr_+0db_mixture.wav",
+          "delay_and_sum": "calibration/pair_02/snr_+0db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": -0.03757077938449038,
+              "delay_and_sum_db": -3.0901396719820773,
+              "improvement_db": -3.052568892597587
+            },
+            "owner_clean": {
+              "baseline_db": -4.865888538273532,
+              "delay_and_sum_db": -7.210737945701371,
+              "improvement_db": -2.344849407427839
+            }
+          }
+        },
+        {
+          "input_snr_db": 5,
+          "other_gain": 1.2742782482659278,
+          "mixture": "calibration/pair_02/snr_+5db_mixture.wav",
+          "delay_and_sum": "calibration/pair_02/snr_+5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": 4.9789280489025645,
+              "delay_and_sum_db": 1.9220508466291308,
+              "improvement_db": -3.0568772022734336
+            },
+            "owner_clean": {
+              "baseline_db": -2.249532903186615,
+              "delay_and_sum_db": -3.803641759868832,
+              "improvement_db": -1.554108856682217
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pair_03",
+      "split": "calibration",
+      "owner_file": "data/raw/LibriSpeech/dev-clean/5536/43358/5536-43358-0004.flac",
+      "other_file": "data/raw/LibriSpeech/dev-clean/5338/284437/5338-284437-0024.flac",
+      "owner_clean": "calibration/pair_03/owner_clean.wav",
+      "owner_ref_mic": "calibration/pair_03/owner_ref_mic.wav",
+      "variants": [
+        {
+          "input_snr_db": -5,
+          "other_gain": 2.5492837703644984,
+          "mixture": "calibration/pair_03/snr_-5db_mixture.wav",
+          "delay_and_sum": "calibration/pair_03/snr_-5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": -5.049202873747722,
+              "delay_and_sum_db": -8.089614773472501,
+              "improvement_db": -3.040411899724779
+            },
+            "owner_clean": {
+              "baseline_db": -10.372160033308692,
+              "delay_and_sum_db": -12.97236462470571,
+              "improvement_db": -2.600204591397018
+            }
+          }
+        },
+        {
+          "input_snr_db": 0,
+          "other_gain": 1.4335676137130215,
+          "mixture": "calibration/pair_03/snr_+0db_mixture.wav",
+          "delay_and_sum": "calibration/pair_03/snr_+0db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": -0.027615229004280817,
+              "delay_and_sum_db": -3.130627979227696,
+              "improvement_db": -3.103012750223415
+            },
+            "owner_clean": {
+              "baseline_db": -6.791231308167129,
+              "delay_and_sum_db": -8.889240789176867,
+              "improvement_db": -2.098009481009738
+            }
+          }
+        },
+        {
+          "input_snr_db": 5,
+          "other_gain": 0.806154311645347,
+          "mixture": "calibration/pair_03/snr_+5db_mixture.wav",
+          "delay_and_sum": "calibration/pair_03/snr_+5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": 4.984500868105433,
+              "delay_and_sum_db": 1.8381638207198847,
+              "improvement_db": -3.146337047385548
+            },
+            "owner_clean": {
+              "baseline_db": -4.513994302381947,
+              "delay_and_sum_db": -5.791296968499614,
+              "improvement_db": -1.2773026661176665
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pair_04",
+      "split": "calibration",
+      "owner_file": "data/raw/LibriSpeech/dev-clean/6313/66129/6313-66129-0031.flac",
+      "other_file": "data/raw/LibriSpeech/dev-clean/2412/153947/2412-153947-0016.flac",
+      "owner_clean": "calibration/pair_04/owner_clean.wav",
+      "owner_ref_mic": "calibration/pair_04/owner_ref_mic.wav",
+      "variants": [
+        {
+          "input_snr_db": -5,
+          "other_gain": 3.741327089749718,
+          "mixture": "calibration/pair_04/snr_-5db_mixture.wav",
+          "delay_and_sum": "calibration/pair_04/snr_-5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": -5.063253705277906,
+              "delay_and_sum_db": -7.754054053322987,
+              "improvement_db": -2.690800348045081
+            },
+            "owner_clean": {
+              "baseline_db": -8.005815712874513,
+              "delay_and_sum_db": -10.329585574299,
+              "improvement_db": -2.323769861424486
+            }
+          }
+        },
+        {
+          "input_snr_db": 0,
+          "other_gain": 2.1039028336204084,
+          "mixture": "calibration/pair_04/snr_+0db_mixture.wav",
+          "delay_and_sum": "calibration/pair_04/snr_+0db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": -0.03548162368279373,
+              "delay_and_sum_db": -2.7334313496077325,
+              "improvement_db": -2.6979497259249388
+            },
+            "owner_clean": {
+              "baseline_db": -3.9133410378905276,
+              "delay_and_sum_db": -5.842903844252037,
+              "improvement_db": -1.9295628063615093
+            }
+          }
+        },
+        {
+          "input_snr_db": 5,
+          "other_gain": 1.183111507529831,
+          "mixture": "calibration/pair_04/snr_+5db_mixture.wav",
+          "delay_and_sum": "calibration/pair_04/snr_+5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": 4.980096846075428,
+              "delay_and_sum_db": 2.246378663152683,
+              "improvement_db": -2.733718182922745
+            },
+            "owner_clean": {
+              "baseline_db": -1.007025758325908,
+              "delay_and_sum_db": -2.242660181690419,
+              "improvement_db": -1.2356344233645111
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pair_05",
+      "split": "calibration",
+      "owner_file": "data/raw/LibriSpeech/dev-clean/1919/142785/1919-142785-0032.flac",
+      "other_file": "data/raw/LibriSpeech/dev-clean/6345/64257/6345-64257-0016.flac",
+      "owner_clean": "calibration/pair_05/owner_clean.wav",
+      "owner_ref_mic": "calibration/pair_05/owner_ref_mic.wav",
+      "variants": [
+        {
+          "input_snr_db": -5,
+          "other_gain": 3.570880741575535,
+          "mixture": "calibration/pair_05/snr_-5db_mixture.wav",
+          "delay_and_sum": "calibration/pair_05/snr_-5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": -4.975025832193943,
+              "delay_and_sum_db": -7.463213059172775,
+              "improvement_db": -2.488187226978832
+            },
+            "owner_clean": {
+              "baseline_db": -27.07349824744188,
+              "delay_and_sum_db": -28.815559656936554,
+              "improvement_db": -1.7420614094946743
+            }
+          }
+        },
+        {
+          "input_snr_db": 0,
+          "other_gain": 2.008053808314283,
+          "mixture": "calibration/pair_05/snr_+0db_mixture.wav",
+          "delay_and_sum": "calibration/pair_05/snr_+0db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": 0.014057812693093474,
+              "delay_and_sum_db": -2.5161806372816575,
+              "improvement_db": -2.530238449974751
+            },
+            "owner_clean": {
+              "baseline_db": -24.09064129624353,
+              "delay_and_sum_db": -25.45446985249673,
+              "improvement_db": -1.3638285562531998
+            }
+          }
+        },
+        {
+          "input_snr_db": 5,
+          "other_gain": 1.129211639620981,
+          "mixture": "calibration/pair_05/snr_+5db_mixture.wav",
+          "delay_and_sum": "calibration/pair_05/snr_+5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": 5.007913062921164,
+              "delay_and_sum_db": 2.4379880039638024,
+              "improvement_db": -2.5699250589573612
+            },
+            "owner_clean": {
+              "baseline_db": -22.387206064831524,
+              "delay_and_sum_db": -23.18318984585975,
+              "improvement_db": -0.7959837810282266
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pair_06",
+      "split": "calibration",
+      "owner_file": "data/raw/LibriSpeech/dev-clean/3752/4944/3752-4944-0039.flac",
+      "other_file": "data/raw/LibriSpeech/dev-clean/6241/66616/6241-66616-0003.flac",
+      "owner_clean": "calibration/pair_06/owner_clean.wav",
+      "owner_ref_mic": "calibration/pair_06/owner_ref_mic.wav",
+      "variants": [
+        {
+          "input_snr_db": -5,
+          "other_gain": 2.927785662065621,
+          "mixture": "calibration/pair_06/snr_-5db_mixture.wav",
+          "delay_and_sum": "calibration/pair_06/snr_-5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": -5.215131051842445,
+              "delay_and_sum_db": -8.384489961790237,
+              "improvement_db": -3.1693589099477917
+            },
+            "owner_clean": {
+              "baseline_db": -31.22565031702986,
+              "delay_and_sum_db": -34.05234936129351,
+              "improvement_db": -2.8266990442636484
+            }
+          }
+        },
+        {
+          "input_snr_db": 0,
+          "other_gain": 1.646414869079285,
+          "mixture": "calibration/pair_06/snr_+0db_mixture.wav",
+          "delay_and_sum": "calibration/pair_06/snr_+0db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": -0.119953173349574,
+              "delay_and_sum_db": -3.2814406611372404,
+              "improvement_db": -3.1614874877876664
+            },
+            "owner_clean": {
+              "baseline_db": -25.791628454145417,
+              "delay_and_sum_db": -27.55676034924747,
+              "improvement_db": -1.7651318951020514
+            }
+          }
+        },
+        {
+          "input_snr_db": 5,
+          "other_gain": 0.9258471192911402,
+          "mixture": "calibration/pair_06/snr_+5db_mixture.wav",
+          "delay_and_sum": "calibration/pair_06/snr_+5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": 4.933114662199443,
+              "delay_and_sum_db": 1.76787603831434,
+              "improvement_db": -3.1652386238851027
+            },
+            "owner_clean": {
+              "baseline_db": -22.930274057455794,
+              "delay_and_sum_db": -23.695429857308614,
+              "improvement_db": -0.7651557998528205
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pair_07",
+      "split": "test",
+      "owner_file": "data/raw/LibriSpeech/dev-clean/422/122949/422-122949-0033.flac",
+      "other_file": "data/raw/LibriSpeech/dev-clean/3170/137482/3170-137482-0019.flac",
+      "owner_clean": "test/pair_07/owner_clean.wav",
+      "owner_ref_mic": "test/pair_07/owner_ref_mic.wav",
+      "variants": [
+        {
+          "input_snr_db": -5,
+          "other_gain": 2.4542602945611933,
+          "mixture": "test/pair_07/snr_-5db_mixture.wav",
+          "delay_and_sum": "test/pair_07/snr_-5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": -5.089591741902617,
+              "delay_and_sum_db": -8.461193243891845,
+              "improvement_db": -3.371601501989228
+            },
+            "owner_clean": {
+              "baseline_db": -28.22247110913328,
+              "delay_and_sum_db": -33.845717510292644,
+              "improvement_db": -5.6232464011593635
+            }
+          }
+        },
+        {
+          "input_snr_db": 0,
+          "other_gain": 1.380131986405598,
+          "mixture": "test/pair_07/snr_+0db_mixture.wav",
+          "delay_and_sum": "test/pair_07/snr_+0db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": -0.050203506743073945,
+              "delay_and_sum_db": -3.3140196459372206,
+              "improvement_db": -3.2638161391941467
+            },
+            "owner_clean": {
+              "baseline_db": -24.289535294438455,
+              "delay_and_sum_db": -28.133349077821702,
+              "improvement_db": -3.843813783383247
+            }
+          }
+        },
+        {
+          "input_snr_db": 5,
+          "other_gain": 0.7761052501729129,
+          "mixture": "test/pair_07/snr_+5db_mixture.wav",
+          "delay_and_sum": "test/pair_07/snr_+5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": 4.971867913811561,
+              "delay_and_sum_db": 1.757487170327472,
+              "improvement_db": -3.214380743484089
+            },
+            "owner_clean": {
+              "baseline_db": -22.07711346864106,
+              "delay_and_sum_db": -24.585321081771497,
+              "improvement_db": -2.5082076131304376
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pair_08",
+      "split": "test",
+      "owner_file": "data/raw/LibriSpeech/dev-clean/2428/83705/2428-83705-0018.flac",
+      "other_file": "data/raw/LibriSpeech/dev-clean/777/126732/777-126732-0002.flac",
+      "owner_clean": "test/pair_08/owner_clean.wav",
+      "owner_ref_mic": "test/pair_08/owner_ref_mic.wav",
+      "variants": [
+        {
+          "input_snr_db": -5,
+          "other_gain": 9.668924139209977,
+          "mixture": "test/pair_08/snr_-5db_mixture.wav",
+          "delay_and_sum": "test/pair_08/snr_-5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": -5.112845040607478,
+              "delay_and_sum_db": -7.617655346286636,
+              "improvement_db": -2.5048103056791575
+            },
+            "owner_clean": {
+              "baseline_db": -10.839836423938305,
+              "delay_and_sum_db": -12.923387671886047,
+              "improvement_db": -2.0835512479477423
+            }
+          }
+        },
+        {
+          "input_snr_db": 0,
+          "other_gain": 5.437235613608294,
+          "mixture": "test/pair_08/snr_+0db_mixture.wav",
+          "delay_and_sum": "test/pair_08/snr_+0db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": -0.06317563830140704,
+              "delay_and_sum_db": -2.5100740238390484,
+              "improvement_db": -2.4468983855376414
+            },
+            "owner_clean": {
+              "baseline_db": -7.391873558955795,
+              "delay_and_sum_db": -8.964289407726985,
+              "improvement_db": -1.5724158487711906
+            }
+          }
+        },
+        {
+          "input_snr_db": 5,
+          "other_gain": 3.0575822803286488,
+          "mixture": "test/pair_08/snr_+5db_mixture.wav",
+          "delay_and_sum": "test/pair_08/snr_+5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": 4.964631252596967,
+              "delay_and_sum_db": 2.5296288670168465,
+              "improvement_db": -2.4350023855801206
+            },
+            "owner_clean": {
+              "baseline_db": -5.239932130434937,
+              "delay_and_sum_db": -6.138565941285037,
+              "improvement_db": -0.8986338108501002
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pair_09",
+      "split": "test",
+      "owner_file": "data/raw/LibriSpeech/dev-clean/7850/281318/7850-281318-0023.flac",
+      "other_file": "data/raw/LibriSpeech/dev-clean/5694/64029/5694-64029-0013.flac",
+      "owner_clean": "test/pair_09/owner_clean.wav",
+      "owner_ref_mic": "test/pair_09/owner_ref_mic.wav",
+      "variants": [
+        {
+          "input_snr_db": -5,
+          "other_gain": 3.414403363230295,
+          "mixture": "test/pair_09/snr_-5db_mixture.wav",
+          "delay_and_sum": "test/pair_09/snr_-5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": -4.673712223480841,
+              "delay_and_sum_db": -7.630936064622713,
+              "improvement_db": -2.9572238411418716
+            },
+            "owner_clean": {
+              "baseline_db": -9.995198963500593,
+              "delay_and_sum_db": -12.54166407521484,
+              "improvement_db": -2.5464651117142463
+            }
+          }
+        },
+        {
+          "input_snr_db": 0,
+          "other_gain": 1.920060112013309,
+          "mixture": "test/pair_09/snr_+0db_mixture.wav",
+          "delay_and_sum": "test/pair_09/snr_+0db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": 0.18584276094884888,
+              "delay_and_sum_db": -2.798506844472357,
+              "improvement_db": -2.984349605421206
+            },
+            "owner_clean": {
+              "baseline_db": -6.516181687189171,
+              "delay_and_sum_db": -8.545222585171937,
+              "improvement_db": -2.0290408979827657
+            }
+          }
+        },
+        {
+          "input_snr_db": 5,
+          "other_gain": 1.0797291478346942,
+          "mixture": "test/pair_09/snr_+5db_mixture.wav",
+          "delay_and_sum": "test/pair_09/snr_+5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": 5.105855590898772,
+              "delay_and_sum_db": 2.093904144649279,
+              "improvement_db": -3.0119514462494927
+            },
+            "owner_clean": {
+              "baseline_db": -4.2646056863378545,
+              "delay_and_sum_db": -5.5105912804380015,
+              "improvement_db": -1.245985594100147
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pair_10",
+      "split": "test",
+      "owner_file": "data/raw/LibriSpeech/dev-clean/251/118436/251-118436-0007.flac",
+      "other_file": "data/raw/LibriSpeech/dev-clean/3853/163249/3853-163249-0009.flac",
+      "owner_clean": "test/pair_10/owner_clean.wav",
+      "owner_ref_mic": "test/pair_10/owner_ref_mic.wav",
+      "variants": [
+        {
+          "input_snr_db": -5,
+          "other_gain": 3.242611060457255,
+          "mixture": "test/pair_10/snr_-5db_mixture.wav",
+          "delay_and_sum": "test/pair_10/snr_-5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": -4.988313503308033,
+              "delay_and_sum_db": -7.228973029992083,
+              "improvement_db": -2.24065952668405
+            },
+            "owner_clean": {
+              "baseline_db": -15.40594980298148,
+              "delay_and_sum_db": -17.095155599510896,
+              "improvement_db": -1.689205796529416
+            }
+          }
+        },
+        {
+          "input_snr_db": 0,
+          "other_gain": 1.823454200814416,
+          "mixture": "test/pair_10/snr_+0db_mixture.wav",
+          "delay_and_sum": "test/pair_10/snr_+0db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": 0.006574823089513515,
+              "delay_and_sum_db": -2.225010575793578,
+              "improvement_db": -2.2315853988830914
+            },
+            "owner_clean": {
+              "baseline_db": -12.185455122039981,
+              "delay_and_sum_db": -13.450293546345604,
+              "improvement_db": -1.2648384243056228
+            }
+          }
+        },
+        {
+          "input_snr_db": 5,
+          "other_gain": 1.0254036517098875,
+          "mixture": "test/pair_10/snr_+5db_mixture.wav",
+          "delay_and_sum": "test/pair_10/snr_+5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": 5.003698995759304,
+              "delay_and_sum_db": 2.766212809550588,
+              "improvement_db": -2.2374861862087165
+            },
+            "owner_clean": {
+              "baseline_db": -10.297235914754477,
+              "delay_and_sum_db": -11.00467018409218,
+              "improvement_db": -0.7074342693377034
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pair_11",
+      "split": "test",
+      "owner_file": "data/raw/LibriSpeech/dev-clean/3576/138058/3576-138058-0012.flac",
+      "other_file": "data/raw/LibriSpeech/dev-clean/6319/57405/6319-57405-0004.flac",
+      "owner_clean": "test/pair_11/owner_clean.wav",
+      "owner_ref_mic": "test/pair_11/owner_ref_mic.wav",
+      "variants": [
+        {
+          "input_snr_db": -5,
+          "other_gain": 3.5126707471201315,
+          "mixture": "test/pair_11/snr_-5db_mixture.wav",
+          "delay_and_sum": "test/pair_11/snr_-5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": -4.790735703420319,
+              "delay_and_sum_db": -7.758179278675468,
+              "improvement_db": -2.9674435752551487
+            },
+            "owner_clean": {
+              "baseline_db": -17.403318046568938,
+              "delay_and_sum_db": -19.87646860618726,
+              "improvement_db": -2.473150559618322
+            }
+          }
+        },
+        {
+          "input_snr_db": 0,
+          "other_gain": 1.9753199228929084,
+          "mixture": "test/pair_11/snr_+0db_mixture.wav",
+          "delay_and_sum": "test/pair_11/snr_+0db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": 0.11864759862040275,
+              "delay_and_sum_db": -2.921245027724819,
+              "improvement_db": -3.039892626345222
+            },
+            "owner_clean": {
+              "baseline_db": -14.525150444297573,
+              "delay_and_sum_db": -16.44820002406533,
+              "improvement_db": -1.9230495797677563
+            }
+          }
+        },
+        {
+          "input_snr_db": 5,
+          "other_gain": 1.1108040231144962,
+          "mixture": "test/pair_11/snr_+5db_mixture.wav",
+          "delay_and_sum": "test/pair_11/snr_+5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": 5.067271705611187,
+              "delay_and_sum_db": 1.9811572456689697,
+              "improvement_db": -3.0861144599422174
+            },
+            "owner_clean": {
+              "baseline_db": -12.845221547747375,
+              "delay_and_sum_db": -14.002091765849753,
+              "improvement_db": -1.1568702181023784
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pair_12",
+      "split": "test",
+      "owner_file": "data/raw/LibriSpeech/dev-clean/8297/275156/8297-275156-0011.flac",
+      "other_file": "data/raw/LibriSpeech/dev-clean/6295/64301/6295-64301-0025.flac",
+      "owner_clean": "test/pair_12/owner_clean.wav",
+      "owner_ref_mic": "test/pair_12/owner_ref_mic.wav",
+      "variants": [
+        {
+          "input_snr_db": -5,
+          "other_gain": 4.857162378109999,
+          "mixture": "test/pair_12/snr_-5db_mixture.wav",
+          "delay_and_sum": "test/pair_12/snr_-5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": -4.885036260783069,
+              "delay_and_sum_db": -7.92679152171206,
+              "improvement_db": -3.0417552609289906
+            },
+            "owner_clean": {
+              "baseline_db": -17.03259216459823,
+              "delay_and_sum_db": -19.782955632425786,
+              "improvement_db": -2.7503634678275546
+            }
+          }
+        },
+        {
+          "input_snr_db": 0,
+          "other_gain": 2.7313831283710845,
+          "mixture": "test/pair_12/snr_+0db_mixture.wav",
+          "delay_and_sum": "test/pair_12/snr_+0db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": 0.0649414646182378,
+              "delay_and_sum_db": -3.0417148674240724,
+              "improvement_db": -3.10665633204231
+            },
+            "owner_clean": {
+              "baseline_db": -14.141890719305184,
+              "delay_and_sum_db": -16.13123126073534,
+              "improvement_db": -1.9893405414301562
+            }
+          }
+        },
+        {
+          "input_snr_db": 5,
+          "other_gain": 1.535969608010757,
+          "mixture": "test/pair_12/snr_+5db_mixture.wav",
+          "delay_and_sum": "test/pair_12/snr_+5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": 5.036684805139009,
+              "delay_and_sum_db": 1.8811767463977014,
+              "improvement_db": -3.1555080587413076
+            },
+            "owner_clean": {
+              "baseline_db": -12.463303166453603,
+              "delay_and_sum_db": -13.545705132278824,
+              "improvement_db": -1.0824019658252215
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pair_13",
+      "split": "test",
+      "owner_file": "data/raw/LibriSpeech/dev-clean/3536/8226/3536-8226-0008.flac",
+      "other_file": "data/raw/LibriSpeech/dev-clean/3000/15664/3000-15664-0023.flac",
+      "owner_clean": "test/pair_13/owner_clean.wav",
+      "owner_ref_mic": "test/pair_13/owner_ref_mic.wav",
+      "variants": [
+        {
+          "input_snr_db": -5,
+          "other_gain": 1.4965076732658547,
+          "mixture": "test/pair_13/snr_-5db_mixture.wav",
+          "delay_and_sum": "test/pair_13/snr_-5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": -5.024211640443983,
+              "delay_and_sum_db": -8.738090402230885,
+              "improvement_db": -3.7138787617869014
+            },
+            "owner_clean": {
+              "baseline_db": -8.602465700188562,
+              "delay_and_sum_db": -11.889727351808808,
+              "improvement_db": -3.2872616516202466
+            }
+          }
+        },
+        {
+          "input_snr_db": 0,
+          "other_gain": 0.8415481081418467,
+          "mixture": "test/pair_13/snr_+0db_mixture.wav",
+          "delay_and_sum": "test/pair_13/snr_+0db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": -0.01360223135615346,
+              "delay_and_sum_db": -3.7245795375573367,
+              "improvement_db": -3.7109773062011833
+            },
+            "owner_clean": {
+              "baseline_db": -4.703306642568748,
+              "delay_and_sum_db": -7.459577189219987,
+              "improvement_db": -2.7562705466512387
+            }
+          }
+        },
+        {
+          "input_snr_db": 5,
+          "other_gain": 0.47323727834391727,
+          "mixture": "test/pair_13/snr_+5db_mixture.wav",
+          "delay_and_sum": "test/pair_13/snr_+5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": 4.9923581900860805,
+              "delay_and_sum_db": 1.268710033476541,
+              "improvement_db": -3.7236481566095394
+            },
+            "owner_clean": {
+              "baseline_db": -2.0386651054654203,
+              "delay_and_sum_db": -3.865250476149317,
+              "improvement_db": -1.8265853706838966
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pair_14",
+      "split": "test",
+      "owner_file": "data/raw/LibriSpeech/dev-clean/8842/302201/8842-302201-0011.flac",
+      "other_file": "data/raw/LibriSpeech/dev-clean/652/130726/652-130726-0017.flac",
+      "owner_clean": "test/pair_14/owner_clean.wav",
+      "owner_ref_mic": "test/pair_14/owner_ref_mic.wav",
+      "variants": [
+        {
+          "input_snr_db": -5,
+          "other_gain": 4.414811072524942,
+          "mixture": "test/pair_14/snr_-5db_mixture.wav",
+          "delay_and_sum": "test/pair_14/snr_-5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": -4.911280117526166,
+              "delay_and_sum_db": -8.261453342144232,
+              "improvement_db": -3.350173224618066
+            },
+            "owner_clean": {
+              "baseline_db": -8.403614287800904,
+              "delay_and_sum_db": -11.422231489530644,
+              "improvement_db": -3.0186172017297395
+            }
+          }
+        },
+        {
+          "input_snr_db": 0,
+          "other_gain": 2.4826307089887023,
+          "mixture": "test/pair_14/snr_+0db_mixture.wav",
+          "delay_and_sum": "test/pair_14/snr_+0db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": 0.050065109195787105,
+              "delay_and_sum_db": -3.4114295532208616,
+              "improvement_db": -3.4614946624166487
+            },
+            "owner_clean": {
+              "baseline_db": -4.446891784928468,
+              "delay_and_sum_db": -7.059093617489481,
+              "improvement_db": -2.612201832561013
+            }
+          }
+        },
+        {
+          "input_snr_db": 5,
+          "other_gain": 1.3960858428509628,
+          "mixture": "test/pair_14/snr_+5db_mixture.wav",
+          "delay_and_sum": "test/pair_14/snr_+5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": 5.028252125812617,
+              "delay_and_sum_db": 1.4881927958648555,
+              "improvement_db": -3.540059329947762
+            },
+            "owner_clean": {
+              "baseline_db": -1.7042751655918331,
+              "delay_and_sum_db": -3.4869307997776633,
+              "improvement_db": -1.7826556341858302
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pair_15",
+      "split": "test",
+      "owner_file": "data/raw/LibriSpeech/dev-clean/1673/143397/1673-143397-0007.flac",
+      "other_file": "data/raw/LibriSpeech/dev-clean/1272/141231/1272-141231-0018.flac",
+      "owner_clean": "test/pair_15/owner_clean.wav",
+      "owner_ref_mic": "test/pair_15/owner_ref_mic.wav",
+      "variants": [
+        {
+          "input_snr_db": -5,
+          "other_gain": 7.087314329143971,
+          "mixture": "test/pair_15/snr_-5db_mixture.wav",
+          "delay_and_sum": "test/pair_15/snr_-5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": -4.987620020481858,
+              "delay_and_sum_db": -8.363451720984854,
+              "improvement_db": -3.375831700502996
+            },
+            "owner_clean": {
+              "baseline_db": -7.933916308523421,
+              "delay_and_sum_db": -10.790955750727791,
+              "improvement_db": -2.8570394422043703
+            }
+          }
+        },
+        {
+          "input_snr_db": 0,
+          "other_gain": 3.9854897318913705,
+          "mixture": "test/pair_15/snr_+0db_mixture.wav",
+          "delay_and_sum": "test/pair_15/snr_+0db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": 0.00696516656968349,
+              "delay_and_sum_db": -3.3828592898769383,
+              "improvement_db": -3.389824456446622
+            },
+            "owner_clean": {
+              "baseline_db": -3.9958792694358802,
+              "delay_and_sum_db": -6.408852846413962,
+              "improvement_db": -2.4129735769780813
+            }
+          }
+        },
+        {
+          "input_snr_db": 5,
+          "other_gain": 2.2412055773643225,
+          "mixture": "test/pair_15/snr_+5db_mixture.wav",
+          "delay_and_sum": "test/pair_15/snr_+5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": 5.0039187099711135,
+              "delay_and_sum_db": 1.5933742987976873,
+              "improvement_db": -3.410544411173426
+            },
+            "owner_clean": {
+              "baseline_db": -1.2261302339212365,
+              "delay_and_sum_db": -2.786324927159758,
+              "improvement_db": -1.5601946932385213
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pair_16",
+      "split": "test",
+      "owner_file": "data/raw/LibriSpeech/dev-clean/84/121123/84-121123-0006.flac",
+      "other_file": "data/raw/LibriSpeech/dev-clean/5895/34615/5895-34615-0014.flac",
+      "owner_clean": "test/pair_16/owner_clean.wav",
+      "owner_ref_mic": "test/pair_16/owner_ref_mic.wav",
+      "variants": [
+        {
+          "input_snr_db": -5,
+          "other_gain": 3.7997953408122105,
+          "mixture": "test/pair_16/snr_-5db_mixture.wav",
+          "delay_and_sum": "test/pair_16/snr_-5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": -5.079313234123212,
+              "delay_and_sum_db": -6.88460105924065,
+              "improvement_db": -1.8052878251174374
+            },
+            "owner_clean": {
+              "baseline_db": -14.337009730573131,
+              "delay_and_sum_db": -15.663559396094671,
+              "improvement_db": -1.32654966552154
+            }
+          }
+        },
+        {
+          "input_snr_db": 0,
+          "other_gain": 2.1367819474044527,
+          "mixture": "test/pair_16/snr_+0db_mixture.wav",
+          "delay_and_sum": "test/pair_16/snr_+0db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": -0.04446189395625577,
+              "delay_and_sum_db": -1.8394677788674263,
+              "improvement_db": -1.7950058849111705
+            },
+            "owner_clean": {
+              "baseline_db": -10.972270960479948,
+              "delay_and_sum_db": -11.86194487056582,
+              "improvement_db": -0.8896739100858717
+            }
+          }
+        },
+        {
+          "input_snr_db": 5,
+          "other_gain": 1.2016007919462348,
+          "mixture": "test/pair_16/snr_+5db_mixture.wav",
+          "delay_and_sum": "test/pair_16/snr_+5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": 4.975075200308976,
+              "delay_and_sum_db": 3.1788724493439693,
+              "improvement_db": -1.7962027509650067
+            },
+            "owner_clean": {
+              "baseline_db": -8.973726114961975,
+              "delay_and_sum_db": -9.35074164089222,
+              "improvement_db": -0.37701552593024523
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pair_17",
+      "split": "test",
+      "owner_file": "data/raw/LibriSpeech/dev-clean/1988/24833/1988-24833-0007.flac",
+      "other_file": "data/raw/LibriSpeech/dev-clean/1993/147149/1993-147149-0012.flac",
+      "owner_clean": "test/pair_17/owner_clean.wav",
+      "owner_ref_mic": "test/pair_17/owner_ref_mic.wav",
+      "variants": [
+        {
+          "input_snr_db": -5,
+          "other_gain": 14.47382378830989,
+          "mixture": "test/pair_17/snr_-5db_mixture.wav",
+          "delay_and_sum": "test/pair_17/snr_-5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": -4.91923501058793,
+              "delay_and_sum_db": -8.091139255306333,
+              "improvement_db": -3.1719042447184025
+            },
+            "owner_clean": {
+              "baseline_db": -9.016240417236876,
+              "delay_and_sum_db": -11.845643244261737,
+              "improvement_db": -2.829402827024861
+            }
+          }
+        },
+        {
+          "input_snr_db": 0,
+          "other_gain": 8.139229249689782,
+          "mixture": "test/pair_17/snr_+0db_mixture.wav",
+          "delay_and_sum": "test/pair_17/snr_+0db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": 0.04556189491893292,
+              "delay_and_sum_db": -3.117173857791639,
+              "improvement_db": -3.1627357527105717
+            },
+            "owner_clean": {
+              "baseline_db": -5.2768153264813,
+              "delay_and_sum_db": -7.574787844950881,
+              "improvement_db": -2.2979725184695816
+            }
+          }
+        },
+        {
+          "input_snr_db": 5,
+          "other_gain": 4.577024962298602,
+          "mixture": "test/pair_17/snr_+5db_mixture.wav",
+          "delay_and_sum": "test/pair_17/snr_+5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": 5.025702884820893,
+              "delay_and_sum_db": 1.8545704286480036,
+              "improvement_db": -3.1711324561728893
+            },
+            "owner_clean": {
+              "baseline_db": -2.7758195480500705,
+              "delay_and_sum_db": -4.24100132719816,
+              "improvement_db": -1.4651817791480894
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pair_18",
+      "split": "test",
+      "owner_file": "data/raw/LibriSpeech/dev-clean/2078/142845/2078-142845-0018.flac",
+      "other_file": "data/raw/LibriSpeech/dev-clean/2803/154320/2803-154320-0014.flac",
+      "owner_clean": "test/pair_18/owner_clean.wav",
+      "owner_ref_mic": "test/pair_18/owner_ref_mic.wav",
+      "variants": [
+        {
+          "input_snr_db": -5,
+          "other_gain": 1.8976141821418993,
+          "mixture": "test/pair_18/snr_-5db_mixture.wav",
+          "delay_and_sum": "test/pair_18/snr_-5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": -4.846625392484665,
+              "delay_and_sum_db": -8.033492812781063,
+              "improvement_db": -3.186867420296398
+            },
+            "owner_clean": {
+              "baseline_db": -15.688926175698175,
+              "delay_and_sum_db": -18.415786865621275,
+              "improvement_db": -2.7268606899231003
+            }
+          }
+        },
+        {
+          "input_snr_db": 0,
+          "other_gain": 1.0671068738856762,
+          "mixture": "test/pair_18/snr_+0db_mixture.wav",
+          "delay_and_sum": "test/pair_18/snr_+0db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": 0.0867697035677395,
+              "delay_and_sum_db": -3.0960857825176658,
+              "improvement_db": -3.1828554860854052
+            },
+            "owner_clean": {
+              "baseline_db": -12.621307322295738,
+              "delay_and_sum_db": -14.605030694889063,
+              "improvement_db": -1.9837233725933245
+            }
+          }
+        },
+        {
+          "input_snr_db": 5,
+          "other_gain": 0.6000782935806018,
+          "mixture": "test/pair_18/snr_+5db_mixture.wav",
+          "delay_and_sum": "test/pair_18/snr_+5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": 5.049089428952252,
+              "delay_and_sum_db": 1.8553438443610326,
+              "improvement_db": -3.1937455845912193
+            },
+            "owner_clean": {
+              "baseline_db": -10.812210937767766,
+              "delay_and_sum_db": -11.899088672087757,
+              "improvement_db": -1.086877734319991
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pair_19",
+      "split": "test",
+      "owner_file": "data/raw/LibriSpeech/dev-clean/2902/9008/2902-9008-0007.flac",
+      "other_file": "data/raw/LibriSpeech/dev-clean/3081/166546/3081-166546-0059.flac",
+      "owner_clean": "test/pair_19/owner_clean.wav",
+      "owner_ref_mic": "test/pair_19/owner_ref_mic.wav",
+      "variants": [
+        {
+          "input_snr_db": -5,
+          "other_gain": 10.446819587639608,
+          "mixture": "test/pair_19/snr_-5db_mixture.wav",
+          "delay_and_sum": "test/pair_19/snr_-5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": -5.011242769940396,
+              "delay_and_sum_db": -7.962763235930974,
+              "improvement_db": -2.951520465990578
+            },
+            "owner_clean": {
+              "baseline_db": -9.80368420519531,
+              "delay_and_sum_db": -12.342467230625275,
+              "improvement_db": -2.5387830254299644
+            }
+          }
+        },
+        {
+          "input_snr_db": 0,
+          "other_gain": 5.874678370937753,
+          "mixture": "test/pair_19/snr_+0db_mixture.wav",
+          "delay_and_sum": "test/pair_19/snr_+0db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": -0.006319476427962822,
+              "delay_and_sum_db": -2.9638075850780243,
+              "improvement_db": -2.9574881086500615
+            },
+            "owner_clean": {
+              "baseline_db": -6.117137957739249,
+              "delay_and_sum_db": -8.147632939077969,
+              "improvement_db": -2.0304949813387196
+            }
+          }
+        },
+        {
+          "input_snr_db": 5,
+          "other_gain": 3.303574420180217,
+          "mixture": "test/pair_19/snr_+5db_mixture.wav",
+          "delay_and_sum": "test/pair_19/snr_+5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": 4.996447869595806,
+              "delay_and_sum_db": 2.0248525400492854,
+              "improvement_db": -2.9715953295465205
+            },
+            "owner_clean": {
+              "baseline_db": -3.7232169684309735,
+              "delay_and_sum_db": -4.964977644159347,
+              "improvement_db": -1.241760675728374
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pair_20",
+      "split": "test",
+      "owner_file": "data/raw/LibriSpeech/dev-clean/1462/170142/1462-170142-0025.flac",
+      "other_file": "data/raw/LibriSpeech/dev-clean/2035/147961/2035-147961-0035.flac",
+      "owner_clean": "test/pair_20/owner_clean.wav",
+      "owner_ref_mic": "test/pair_20/owner_ref_mic.wav",
+      "variants": [
+        {
+          "input_snr_db": -5,
+          "other_gain": 2.074837149400161,
+          "mixture": "test/pair_20/snr_-5db_mixture.wav",
+          "delay_and_sum": "test/pair_20/snr_-5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": -5.2510470361401325,
+              "delay_and_sum_db": -8.287156156821922,
+              "improvement_db": -3.0361091206817896
+            },
+            "owner_clean": {
+              "baseline_db": -14.946427870748064,
+              "delay_and_sum_db": -17.43489396302799,
+              "improvement_db": -2.488466092279925
+            }
+          }
+        },
+        {
+          "input_snr_db": 0,
+          "other_gain": 1.166766672147853,
+          "mixture": "test/pair_20/snr_+0db_mixture.wav",
+          "delay_and_sum": "test/pair_20/snr_+0db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": -0.13977992763999803,
+              "delay_and_sum_db": -2.942626272439195,
+              "improvement_db": -2.802846344799197
+            },
+            "owner_clean": {
+              "baseline_db": -11.761655994072843,
+              "delay_and_sum_db": -13.522941591724141,
+              "improvement_db": -1.7612855976512982
+            }
+          }
+        },
+        {
+          "input_snr_db": 5,
+          "other_gain": 0.6561211166035571,
+          "mixture": "test/pair_20/snr_+5db_mixture.wav",
+          "delay_and_sum": "test/pair_20/snr_+5db_das.wav",
+          "si_sdr": {
+            "owner_ref_mic": {
+              "baseline_db": 4.922169661968285,
+              "delay_and_sum_db": 2.2405956815763703,
+              "improvement_db": -2.6815739803919145
+            },
+            "owner_clean": {
+              "baseline_db": -9.899066337303445,
+              "delay_and_sum_db": -10.87500343780508,
+              "improvement_db": -0.9759371005016355
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "median_test_si_sdr_improvement_db": {
+    "-5": {
+      "owner_ref_mic": -3.03893219080539,
+      "owner_clean": -2.6366629008186733
+    },
+    "0": {
+      "owner_ref_mic": -3.073274479193766,
+      "owner_clean": -2.009190719706461
+    },
+    "5": {
+      "owner_ref_mic": -3.1208112593417625,
+      "owner_clean": -1.1993154469153762
+    }
+  }
+}

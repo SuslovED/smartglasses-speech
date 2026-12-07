@@ -1,0 +1,25 @@
+{
+  "reference_channel": 0,
+  "clean_alignment_samples": 160,
+  "relative_delays_samples": [
+    0.0,
+    1.5038695335388184,
+    -0.14570730924606323,
+    2.352757215499878,
+    1.9321982860565186,
+    4.3202314376831055,
+    4.990044593811035
+  ],
+  "si_sdr": {
+    "owner_ref_mic": {
+      "baseline_db": -0.0020436303844961756,
+      "delay_and_sum_db": -3.3141345876826955,
+      "improvement_db": -3.3120909572981994
+    },
+    "owner_clean": {
+      "baseline_db": -11.686004994086181,
+      "delay_and_sum_db": -13.913542717875522,
+      "improvement_db": -2.2275377237893412
+    }
+  }
+}
