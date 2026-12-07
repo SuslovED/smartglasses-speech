@@ -1,0 +1,821 @@
+{
+  "calibration_source": "owner_only",
+  "band_edges_hz": [
+    125,
+    250,
+    500,
+    1000,
+    2000,
+    4000,
+    8000
+  ],
+  "frame_ms": 32,
+  "speech_threshold_db_below_max_rms": -35,
+  "gain_limit_db": 6,
+  "calibration_corrections_db": {
+    "pair_01": [
+      2.2001874661876264,
+      -0.1212069230175937,
+      0.09310118926712879,
+      -3.7287253983044972,
+      2.9038491800468815,
+      8.727851839392624
+    ],
+    "pair_02": [
+      0.37745848447783614,
+      -0.26444189456781053,
+      0.08067024798956174,
+      -3.088995148475818,
+      3.480881217783085,
+      8.472855566316115
+    ],
+    "pair_03": [
+      1.5667367707402782,
+      -0.37817027367167527,
+      -0.1659431694238343,
+      -3.5255133581899356,
+      3.1757489771365046,
+      9.434505950916074
+    ],
+    "pair_04": [
+      1.2974121732362907,
+      0.3477312981687355,
+      0.30835919842386417,
+      -3.1298700929054153,
+      2.051521661474955,
+      9.625793918106437
+    ],
+    "pair_05": [
+      0.6285957768985224,
+      -0.3057908579778025,
+      -0.009875493979699064,
+      -4.096500808357649,
+      2.7078195709251056,
+      10.10744184768422
+    ],
+    "pair_06": [
+      0.7800169579771232,
+      -3.595827795421557,
+      -2.9007443719237047,
+      -6.541973027522271,
+      0.8391287421111048,
+      6.090576429847402
+    ]
+  },
+  "gains_db": [
+    1.038714565606707,
+    -0.2851163762728065,
+    0.03539737700493134,
+    -3.627119378247216,
+    2.8058343754859933,
+    6.0
+  ],
+  "test_results": [
+    {
+      "pair_id": "pair_07",
+      "input_snr_db": -5,
+      "delay_and_sum_eq": "test/pair_07/snr_-5db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": -8.43355348173257,
+          "change_vs_delay_and_sum_db": 0.02763976340315999,
+          "change_vs_reference_mic_db": -3.343961739829953
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -36.30351770151709,
+          "change_vs_delay_and_sum_db": -2.4578002203734854,
+          "change_vs_reference_mic_db": -8.081046592383807
+        }
+      }
+    },
+    {
+      "pair_id": "pair_07",
+      "input_snr_db": 0,
+      "delay_and_sum_eq": "test/pair_07/snr_+0db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": -3.3181840601770496,
+          "change_vs_delay_and_sum_db": -0.004164413086931162,
+          "change_vs_reference_mic_db": -3.2679805534339756
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -30.334212970648696,
+          "change_vs_delay_and_sum_db": -2.2008638370822844,
+          "change_vs_reference_mic_db": -6.044677676210242
+        }
+      }
+    },
+    {
+      "pair_id": "pair_07",
+      "input_snr_db": 5,
+      "delay_and_sum_eq": "test/pair_07/snr_+5db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": 1.650811428871345,
+          "change_vs_delay_and_sum_db": -0.10667573587507806,
+          "change_vs_reference_mic_db": -3.3210564849402164
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -26.714111157031546,
+          "change_vs_delay_and_sum_db": -2.128790080076172,
+          "change_vs_reference_mic_db": -4.636997688390487
+        }
+      }
+    },
+    {
+      "pair_id": "pair_08",
+      "input_snr_db": -5,
+      "delay_and_sum_eq": "test/pair_08/snr_-5db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": -9.315804067600741,
+          "change_vs_delay_and_sum_db": -1.6981487152305714,
+          "change_vs_reference_mic_db": -4.202959026993263
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -15.14637625561786,
+          "change_vs_delay_and_sum_db": -2.2229885814102985,
+          "change_vs_reference_mic_db": -4.3065398316795545
+        }
+      }
+    },
+    {
+      "pair_id": "pair_08",
+      "input_snr_db": 0,
+      "delay_and_sum_eq": "test/pair_08/snr_+0db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": -4.222611127857618,
+          "change_vs_delay_and_sum_db": -1.7125371034121128,
+          "change_vs_reference_mic_db": -4.159435489556211
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -11.058149560938762,
+          "change_vs_delay_and_sum_db": -2.093860157484462,
+          "change_vs_reference_mic_db": -3.6662760019829674
+        }
+      }
+    },
+    {
+      "pair_id": "pair_08",
+      "input_snr_db": 5,
+      "delay_and_sum_eq": "test/pair_08/snr_+5db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": 0.6820114838080782,
+          "change_vs_delay_and_sum_db": -1.8476173767096848,
+          "change_vs_reference_mic_db": -4.282619768788889
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -7.9728133162663415,
+          "change_vs_delay_and_sum_db": -1.834247373912902,
+          "change_vs_reference_mic_db": -2.7328811858314044
+        }
+      }
+    },
+    {
+      "pair_id": "pair_09",
+      "input_snr_db": -5,
+      "delay_and_sum_eq": "test/pair_09/snr_-5db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": -8.625205232909876,
+          "change_vs_delay_and_sum_db": -0.9942691740298466,
+          "change_vs_reference_mic_db": -3.9514930094290346
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -13.443952033200635,
+          "change_vs_delay_and_sum_db": -0.9022879566809578,
+          "change_vs_reference_mic_db": -3.4487530697000413
+        }
+      }
+    },
+    {
+      "pair_id": "pair_09",
+      "input_snr_db": 0,
+      "delay_and_sum_eq": "test/pair_09/snr_+0db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": -3.8249010631181313,
+          "change_vs_delay_and_sum_db": -1.0263942166347784,
+          "change_vs_reference_mic_db": -4.01074382406698
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -9.364800742866235,
+          "change_vs_delay_and_sum_db": -0.8195781627700338,
+          "change_vs_reference_mic_db": -2.848619055677064
+        }
+      }
+    },
+    {
+      "pair_id": "pair_09",
+      "input_snr_db": 5,
+      "delay_and_sum_eq": "test/pair_09/snr_+5db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": 0.9657880916526063,
+          "change_vs_delay_and_sum_db": -1.1281160501483245,
+          "change_vs_reference_mic_db": -4.1400674992461655
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -6.154380588597004,
+          "change_vs_delay_and_sum_db": -0.6437893030992656,
+          "change_vs_reference_mic_db": -1.8897749022591492
+        }
+      }
+    },
+    {
+      "pair_id": "pair_10",
+      "input_snr_db": -5,
+      "delay_and_sum_eq": "test/pair_10/snr_-5db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": -7.251324013035633,
+          "change_vs_delay_and_sum_db": -0.022350988901071567,
+          "change_vs_reference_mic_db": -2.2630105097276
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -17.71222961710638,
+          "change_vs_delay_and_sum_db": -0.6170740189299337,
+          "change_vs_reference_mic_db": -2.306279814124901
+        }
+      }
+    },
+    {
+      "pair_id": "pair_10",
+      "input_snr_db": 0,
+      "delay_and_sum_eq": "test/pair_10/snr_+0db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": -2.2619124126512324,
+          "change_vs_delay_and_sum_db": -0.036901834186473526,
+          "change_vs_reference_mic_db": -2.268487235740746
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -14.110925002040469,
+          "change_vs_delay_and_sum_db": -0.6606314494890757,
+          "change_vs_reference_mic_db": -1.9254698800004881
+        }
+      }
+    },
+    {
+      "pair_id": "pair_10",
+      "input_snr_db": 5,
+      "delay_and_sum_eq": "test/pair_10/snr_+5db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": 2.680873015675762,
+          "change_vs_delay_and_sum_db": -0.08533979515487733,
+          "change_vs_reference_mic_db": -2.3228259800835422
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -11.707104732626856,
+          "change_vs_delay_and_sum_db": -0.7024345551247393,
+          "change_vs_reference_mic_db": -1.409868817872379
+        }
+      }
+    },
+    {
+      "pair_id": "pair_11",
+      "input_snr_db": -5,
+      "delay_and_sum_eq": "test/pair_11/snr_-5db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": -7.901027090829862,
+          "change_vs_delay_and_sum_db": -0.14284781473546104,
+          "change_vs_reference_mic_db": -3.110291387409543
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -20.602134682684913,
+          "change_vs_delay_and_sum_db": -0.7256660750076342,
+          "change_vs_reference_mic_db": -3.198816636115975
+        }
+      }
+    },
+    {
+      "pair_id": "pair_11",
+      "input_snr_db": 0,
+      "delay_and_sum_eq": "test/pair_11/snr_+0db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": -3.074620854455117,
+          "change_vs_delay_and_sum_db": -0.15337582492013224,
+          "change_vs_reference_mic_db": -3.1932684530755195
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -17.240873383916625,
+          "change_vs_delay_and_sum_db": -0.7926733527992553,
+          "change_vs_reference_mic_db": -2.7157229396190523
+        }
+      }
+    },
+    {
+      "pair_id": "pair_11",
+      "input_snr_db": 5,
+      "delay_and_sum_eq": "test/pair_11/snr_+5db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": 1.7773250932492957,
+          "change_vs_delay_and_sum_db": -0.20383215098701113,
+          "change_vs_reference_mic_db": -3.2899466123618915
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -14.834037668184676,
+          "change_vs_delay_and_sum_db": -0.8319459036482595,
+          "change_vs_reference_mic_db": -1.988816120437301
+        }
+      }
+    },
+    {
+      "pair_id": "pair_12",
+      "input_snr_db": -5,
+      "delay_and_sum_eq": "test/pair_12/snr_-5db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": -8.18047778962332,
+          "change_vs_delay_and_sum_db": -0.25368627200087257,
+          "change_vs_reference_mic_db": -3.29544152884025
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -20.282055561004853,
+          "change_vs_delay_and_sum_db": -0.499099930448871,
+          "change_vs_reference_mic_db": -3.2494633964066217
+        }
+      }
+    },
+    {
+      "pair_id": "pair_12",
+      "input_snr_db": 0,
+      "delay_and_sum_eq": "test/pair_12/snr_+0db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": -3.352831997485277,
+          "change_vs_delay_and_sum_db": -0.31111712674535497,
+          "change_vs_reference_mic_db": -3.417773462103515
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -16.679024014292917,
+          "change_vs_delay_and_sum_db": -0.5477927442584019,
+          "change_vs_reference_mic_db": -2.5371332949877328
+        }
+      }
+    },
+    {
+      "pair_id": "pair_12",
+      "input_snr_db": 5,
+      "delay_and_sum_eq": "test/pair_12/snr_+5db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": 1.4259091956416303,
+          "change_vs_delay_and_sum_db": -0.45526754922651236,
+          "change_vs_reference_mic_db": -3.6107756094973786
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -14.10881494314098,
+          "change_vs_delay_and_sum_db": -0.5631098066004547,
+          "change_vs_reference_mic_db": -1.6455117766873766
+        }
+      }
+    },
+    {
+      "pair_id": "pair_13",
+      "input_snr_db": -5,
+      "delay_and_sum_eq": "test/pair_13/snr_-5db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": -11.703577522235186,
+          "change_vs_delay_and_sum_db": -2.965487114692161,
+          "change_vs_reference_mic_db": -6.6793658817912025
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -14.685563337632468,
+          "change_vs_delay_and_sum_db": -2.795835981947233,
+          "change_vs_reference_mic_db": -6.083097637443906
+        }
+      }
+    },
+    {
+      "pair_id": "pair_13",
+      "input_snr_db": 0,
+      "delay_and_sum_eq": "test/pair_13/snr_+0db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": -6.71251785865615,
+          "change_vs_delay_and_sum_db": -2.987938325173623,
+          "change_vs_reference_mic_db": -6.698915627299996
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -10.030366156360985,
+          "change_vs_delay_and_sum_db": -2.5707889703659514,
+          "change_vs_reference_mic_db": -5.327059513792237
+        }
+      }
+    },
+    {
+      "pair_id": "pair_13",
+      "input_snr_db": 5,
+      "delay_and_sum_eq": "test/pair_13/snr_+5db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": -1.8088460882569857,
+          "change_vs_delay_and_sum_db": -3.077556129359632,
+          "change_vs_reference_mic_db": -6.801204278343066
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -5.938463826990561,
+          "change_vs_delay_and_sum_db": -2.0732133559616326,
+          "change_vs_reference_mic_db": -3.8997987215251406
+        }
+      }
+    },
+    {
+      "pair_id": "pair_14",
+      "input_snr_db": -5,
+      "delay_and_sum_eq": "test/pair_14/snr_-5db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": -9.255537186269024,
+          "change_vs_delay_and_sum_db": -0.9940838431656829,
+          "change_vs_reference_mic_db": -4.344257068742857
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -12.165247774743996,
+          "change_vs_delay_and_sum_db": -0.7430162851795306,
+          "change_vs_reference_mic_db": -3.761633486943092
+        }
+      }
+    },
+    {
+      "pair_id": "pair_14",
+      "input_snr_db": 0,
+      "delay_and_sum_eq": "test/pair_14/snr_+0db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": -4.46663584516799,
+          "change_vs_delay_and_sum_db": -1.0552062933174744,
+          "change_vs_reference_mic_db": -4.5167009543637775
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -7.71739508893769,
+          "change_vs_delay_and_sum_db": -0.6583014749318226,
+          "change_vs_reference_mic_db": -3.270503304009222
+        }
+      }
+    },
+    {
+      "pair_id": "pair_14",
+      "input_snr_db": 5,
+      "delay_and_sum_eq": "test/pair_14/snr_+5db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": 0.3012786276499191,
+          "change_vs_delay_and_sum_db": -1.1869141597272193,
+          "change_vs_reference_mic_db": -4.726973498162698
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -3.956526702223443,
+          "change_vs_delay_and_sum_db": -0.4695958928575741,
+          "change_vs_reference_mic_db": -2.25225153663161
+        }
+      }
+    },
+    {
+      "pair_id": "pair_15",
+      "input_snr_db": -5,
+      "delay_and_sum_eq": "test/pair_15/snr_-5db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": -9.212206771662332,
+          "change_vs_delay_and_sum_db": -0.8487550501985854,
+          "change_vs_reference_mic_db": -4.224586751180475
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -11.336698229364632,
+          "change_vs_delay_and_sum_db": -0.5457424789286147,
+          "change_vs_reference_mic_db": -3.4027819208412113
+        }
+      }
+    },
+    {
+      "pair_id": "pair_15",
+      "input_snr_db": 0,
+      "delay_and_sum_eq": "test/pair_15/snr_+0db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": -4.257872784306751,
+          "change_vs_delay_and_sum_db": -0.8750134943223653,
+          "change_vs_reference_mic_db": -4.2648379508764345
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -6.876722858512776,
+          "change_vs_delay_and_sum_db": -0.4678700140315506,
+          "change_vs_reference_mic_db": -2.880843589076896
+        }
+      }
+    },
+    {
+      "pair_id": "pair_15",
+      "input_snr_db": 5,
+      "delay_and_sum_eq": "test/pair_15/snr_+5db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": 0.6303721805635409,
+          "change_vs_delay_and_sum_db": -0.9630021156558577,
+          "change_vs_reference_mic_db": -4.373546529407573
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -3.0765634160949284,
+          "change_vs_delay_and_sum_db": -0.29023848693706666,
+          "change_vs_reference_mic_db": -1.850433182173692
+        }
+      }
+    },
+    {
+      "pair_id": "pair_16",
+      "input_snr_db": -5,
+      "delay_and_sum_eq": "test/pair_16/snr_-5db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": -5.866646000674008,
+          "change_vs_delay_and_sum_db": 1.0179550645935107,
+          "change_vs_reference_mic_db": -0.7873327665507954
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -14.044165692429115,
+          "change_vs_delay_and_sum_db": 1.619393701652239,
+          "change_vs_reference_mic_db": 0.2928440381440165
+        }
+      }
+    },
+    {
+      "pair_id": "pair_16",
+      "input_snr_db": 0,
+      "delay_and_sum_eq": "test/pair_16/snr_+0db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": -0.8612236956644759,
+          "change_vs_delay_and_sum_db": 0.9782440782778812,
+          "change_vs_reference_mic_db": -0.8167618017082201
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -10.449867229298018,
+          "change_vs_delay_and_sum_db": 1.412077639145096,
+          "change_vs_reference_mic_db": 0.5224037311819298
+        }
+      }
+    },
+    {
+      "pair_id": "pair_16",
+      "input_snr_db": 5,
+      "delay_and_sum_eq": "test/pair_16/snr_+5db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": 4.041931072944807,
+          "change_vs_delay_and_sum_db": 0.8630586234479942,
+          "change_vs_reference_mic_db": -0.9331441273641694
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -8.204288388872431,
+          "change_vs_delay_and_sum_db": 1.1464532573670745,
+          "change_vs_reference_mic_db": 0.769437726089544
+        }
+      }
+    },
+    {
+      "pair_id": "pair_17",
+      "input_snr_db": -5,
+      "delay_and_sum_eq": "test/pair_17/snr_-5db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": -9.218450515525593,
+          "change_vs_delay_and_sum_db": -1.1273112548109605,
+          "change_vs_reference_mic_db": -4.299215504937663
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -12.923005741015599,
+          "change_vs_delay_and_sum_db": -1.0773624911468325,
+          "change_vs_reference_mic_db": -3.906765323778723
+        }
+      }
+    },
+    {
+      "pair_id": "pair_17",
+      "input_snr_db": 0,
+      "delay_and_sum_eq": "test/pair_17/snr_+0db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": -4.26236659067235,
+          "change_vs_delay_and_sum_db": -1.145192734929887,
+          "change_vs_reference_mic_db": -4.307928485591283
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -8.539186667164804,
+          "change_vs_delay_and_sum_db": -0.9643988257281189,
+          "change_vs_reference_mic_db": -3.2623713406835044
+        }
+      }
+    },
+    {
+      "pair_id": "pair_17",
+      "input_snr_db": 5,
+      "delay_and_sum_eq": "test/pair_17/snr_+5db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": 0.6523238524172925,
+          "change_vs_delay_and_sum_db": -1.202246579293419,
+          "change_vs_reference_mic_db": -4.373379032403601
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -4.981300709601813,
+          "change_vs_delay_and_sum_db": -0.7402993813105292,
+          "change_vs_reference_mic_db": -2.2054811615517425
+        }
+      }
+    },
+    {
+      "pair_id": "pair_18",
+      "input_snr_db": -5,
+      "delay_and_sum_eq": "test/pair_18/snr_-5db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": -8.256465717868366,
+          "change_vs_delay_and_sum_db": -0.22297291041465073,
+          "change_vs_reference_mic_db": -3.4098403253837013
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -18.94683909479471,
+          "change_vs_delay_and_sum_db": -0.5310522365834629,
+          "change_vs_reference_mic_db": -3.257912919096537
+        }
+      }
+    },
+    {
+      "pair_id": "pair_18",
+      "input_snr_db": 0,
+      "delay_and_sum_eq": "test/pair_18/snr_+0db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": -3.357258062306283,
+          "change_vs_delay_and_sum_db": -0.2611722812174322,
+          "change_vs_reference_mic_db": -3.4440277658740226
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -15.142347328657713,
+          "change_vs_delay_and_sum_db": -0.537316643076192,
+          "change_vs_reference_mic_db": -2.521040006361975
+        }
+      }
+    },
+    {
+      "pair_id": "pair_18",
+      "input_snr_db": 5,
+      "delay_and_sum_eq": "test/pair_18/snr_+5db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": 1.4547607049416933,
+          "change_vs_delay_and_sum_db": -0.4005831338310428,
+          "change_vs_reference_mic_db": -3.5943287240105586
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -12.44353412585529,
+          "change_vs_delay_and_sum_db": -0.5444454435543911,
+          "change_vs_reference_mic_db": -1.6313231880875243
+        }
+      }
+    },
+    {
+      "pair_id": "pair_19",
+      "input_snr_db": -5,
+      "delay_and_sum_eq": "test/pair_19/snr_-5db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": -8.316233936933255,
+          "change_vs_delay_and_sum_db": -0.3534706936330201,
+          "change_vs_reference_mic_db": -3.304991166992859
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -12.648382613361356,
+          "change_vs_delay_and_sum_db": -0.30591537957430326,
+          "change_vs_reference_mic_db": -2.844698408166046
+        }
+      }
+    },
+    {
+      "pair_id": "pair_19",
+      "input_snr_db": 0,
+      "delay_and_sum_eq": "test/pair_19/snr_+0db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": -3.333140442377478,
+          "change_vs_delay_and_sum_db": -0.3693328621260772,
+          "change_vs_reference_mic_db": -3.326820965949515
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -8.415910643770772,
+          "change_vs_delay_and_sum_db": -0.268277711391141,
+          "change_vs_reference_mic_db": -2.2987726860315227
+        }
+      }
+    },
+    {
+      "pair_id": "pair_19",
+      "input_snr_db": 5,
+      "delay_and_sum_eq": "test/pair_19/snr_+5db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": 1.6047520666178072,
+          "change_vs_delay_and_sum_db": -0.42010047237651893,
+          "change_vs_reference_mic_db": -3.3916958029779987
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -5.1652154658478855,
+          "change_vs_delay_and_sum_db": -0.20023781576113553,
+          "change_vs_reference_mic_db": -1.441998497416912
+        }
+      }
+    },
+    {
+      "pair_id": "pair_20",
+      "input_snr_db": -5,
+      "delay_and_sum_eq": "test/pair_20/snr_-5db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": -7.994804234033763,
+          "change_vs_delay_and_sum_db": 0.29235192206108884,
+          "change_vs_reference_mic_db": -2.743757197893631
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -17.829452853422772,
+          "change_vs_delay_and_sum_db": -0.3945588941572886,
+          "change_vs_reference_mic_db": -2.8830249826747085
+        }
+      }
+    },
+    {
+      "pair_id": "pair_20",
+      "input_snr_db": 0,
+      "delay_and_sum_eq": "test/pair_20/snr_+0db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": -2.666449235371613,
+          "change_vs_delay_and_sum_db": 0.27617704198036774,
+          "change_vs_reference_mic_db": -2.526669307731615
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -14.046892195274946,
+          "change_vs_delay_and_sum_db": -0.5239506044484656,
+          "change_vs_reference_mic_db": -2.2852362012021032
+        }
+      }
+    },
+    {
+      "pair_id": "pair_20",
+      "input_snr_db": 5,
+      "delay_and_sum_eq": "test/pair_20/snr_+5db_das_eq_owner_only.wav",
+      "si_sdr": {
+        "owner_ref_mic": {
+          "delay_and_sum_eq_db": 2.4637374236473173,
+          "change_vs_delay_and_sum_db": 0.2231417421840698,
+          "change_vs_reference_mic_db": -2.4584322383209676
+        },
+        "owner_clean": {
+          "delay_and_sum_eq_db": -11.548760665849215,
+          "change_vs_delay_and_sum_db": -0.6737572256960611,
+          "change_vs_reference_mic_db": -1.6496943285457704
+        }
+      }
+    }
+  ],
+  "median_test_changes_db": {
+    "-5": {
+      "owner_ref_mic": {
+        "change_vs_delay_and_sum_db": -0.3035784828169463,
+        "change_vs_reference_mic_db": -3.376901032606827
+      },
+      "owner_clean": {
+        "change_vs_delay_and_sum_db": -0.671370046968784,
+        "change_vs_reference_mic_db": -3.330347419968874
+      }
+    },
+    "0": {
+      "owner_ref_mic": {
+        "change_vs_delay_and_sum_db": -0.3402249944357161,
+        "change_vs_reference_mic_db": -3.4309006139887686
+      },
+      "owner_clean": {
+        "change_vs_delay_and_sum_db": -0.6594664622104491,
+        "change_vs_reference_mic_db": -2.782170997648058
+      }
+    },
+    "5": {
+      "owner_ref_mic": {
+        "change_vs_delay_and_sum_db": -0.43768401080151564,
+        "change_vs_reference_mic_db": -3.6025521667539686
+      },
+      "owner_clean": {
+        "change_vs_delay_and_sum_db": -0.6587732643976634,
+        "change_vs_reference_mic_db": -1.8701040422164206
+      }
+    }
+  }
+}

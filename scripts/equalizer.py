@@ -61,10 +61,23 @@ if __name__ == "__main__":
 
     parser = argparse.ArgumentParser(description="Настроить EQ на калибровке и оценить на тесте.")
     parser.add_argument("folder", type=Path, help="Папка с experiment.json и аудио")
-    folder = parser.parse_args().folder
+    parser.add_argument("--owner-only", action="store_true", help="Настроить EQ на голосе владельца без собеседника")
+    args = parser.parse_args()
+    folder = args.folder
     experiment = json.loads((folder / "experiment.json").read_text())
     rate = experiment["sample_rate_hz"]
     arrival = experiment["clean_alignment_samples"]
+    suffix = "_owner_only" if args.owner_only else ""
+
+    if args.owner_only:
+        from scipy.signal import fftconvolve
+
+        from delay_and_sum import delay_and_sum
+        from inspect_mcas import load_mcas_record
+
+        record = load_mcas_record(Path(experiment["rir_file"]))
+        mouth = record["mic_to_mouth_source"][experiment["mouth_id"]]["rir"]
+        delays = experiment["relative_delays_samples"]
 
     calibration = {}
     for pair in experiment["pairs"]:
@@ -72,6 +85,12 @@ if __name__ == "__main__":
             continue
         clean, _ = sf.read(folder / pair["owner_clean"])
         interval = slice(arrival, arrival + len(clean))
+        if args.owner_only:
+            # Используем тот же отклик владельца и те же задержки, что при обработке смеси.
+            channels = fftconvolve(clean[None, :], mouth, axes=1)
+            processed = delay_and_sum(channels, delays)
+            calibration[pair["id"]] = band_corrections(clean, processed[interval], rate).tolist()
+            continue
         corrections = []
         for variant in pair["variants"]:
             processed, _ = sf.read(folder / variant["delay_and_sum"])
@@ -90,7 +109,7 @@ if __name__ == "__main__":
             path = folder / variant["delay_and_sum"]
             processed, _ = sf.read(path)
             filtered = apply_eq(processed, gains, rate)
-            output = path.with_name(path.stem + "_eq.wav")
+            output = path.with_name(f"{path.stem}_eq{suffix}.wav")
             sf.write(output, filtered, rate, subtype="FLOAT")
             scores = {}
             for name, reference, interval in (
@@ -123,6 +142,7 @@ if __name__ == "__main__":
             }
 
     report = {
+        "calibration_source": "owner_only" if args.owner_only else "mixture",
         "band_edges_hz": BAND_EDGES,
         "frame_ms": FRAME_MS,
         "speech_threshold_db_below_max_rms": SPEECH_THRESHOLD_DB,
@@ -132,6 +152,6 @@ if __name__ == "__main__":
         "test_results": results,
         "median_test_changes_db": summary,
     }
-    (folder / "equalizer.json").write_text(json.dumps(report, indent=2) + "\n")
+    (folder / f"equalizer{suffix}.json").write_text(json.dumps(report, indent=2) + "\n")
     print("Поправки EQ (дБ):", np.round(gains, 2))
     print(json.dumps(summary, indent=2))

@@ -15,9 +15,12 @@ from make_demo_mix import read_clip
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Сравнить тембр владельца и остаток помехи.")
     parser.add_argument("folder", type=Path, help="Папка с experiment.json и equalizer.json")
-    folder = parser.parse_args().folder
+    parser.add_argument("--owner-only", action="store_true", help="Взять EQ, настроенный на голосе владельца")
+    args = parser.parse_args()
+    folder = args.folder
+    suffix = "_owner_only" if args.owner_only else ""
     experiment = json.loads((folder / "experiment.json").read_text())
-    equalizer = json.loads((folder / "equalizer.json").read_text())
+    equalizer = json.loads((folder / f"equalizer{suffix}.json").read_text())
     rate = experiment["sample_rate_hz"]
     mic = experiment["reference_channel"]
     delays = experiment["relative_delays_samples"]
@@ -85,5 +88,5 @@ if __name__ == "__main__":
         },
     }
     result = {"band_edges_hz": BAND_EDGES, "summary": summary, "test_pairs": pairs}
-    (folder / "timbre.json").write_text(json.dumps(result, indent=2) + "\n")
+    (folder / f"timbre{suffix}.json").write_text(json.dumps(result, indent=2) + "\n")
     print(json.dumps(summary, indent=2))
